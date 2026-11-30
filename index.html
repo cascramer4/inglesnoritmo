@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Inglês no Ritmo — Desafio 7 Dias</title>
+  <meta name="description" content="Um método prático de 7 dias onde você aprende a ouvir e pronunciar inglês real através de hits conhecidos — sem gramática chata e sem decoreba." />
+
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            surface: {
+              white: '#FFFFFF',
+              subtle: '#F8FAFC',
+              border: '#E5E7EB'
+            },
+            ink: {
+              primary: '#111827',
+              secondary: '#4B5563',
+              navy: '#0F172A'
+            },
+            action: {
+              green: '#16A34A',
+              greenHover: '#15803D'
+            }
+          },
+          fontFamily: {
+            sans: ['Inter', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    body {
+      background-color: #FFFFFF;
+      color: #111827;
+      font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+    }
+    .faq-content {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.25s ease, opacity 0.2s ease;
+      opacity: 0;
+    }
+    .faq-row.open .faq-content {
+      opacity: 1;
+    }
+    .faq-row.open .faq-chevron {
+      transform: rotate(180deg);
+    }
+  </style>
+</head>
+<body class="font-sans antialiased selection:bg-ink-navy selection:text-white">
+
+  <!-- ===================================================================== -->
+  <!-- BLOCO 1: HEADER MINIMALISTA + HERO SECTION                            -->
+  <!-- ===================================================================== -->
+  <header class="border-b border-surface-border bg-surface-white">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+      <a href="#" class="text-lg font-bold tracking-tight text-ink-navy">
+        Inglês no Ritmo
+      </a>
+      <a href="#oferta" class="text-sm font-medium text-ink-navy border border-surface-border hover:border-ink-navy px-4 py-2 rounded-lg transition-colors">
+        Garantir Vaga
+      </a>
+    </div>
+  </header>
+
+  <section class="py-16 sm:py-20 px-4 sm:px-6 bg-surface-white">
+    <div class="max-w-4xl mx-auto text-center">
+      <h1 class="text-3xl sm:text-5xl font-extrabold text-ink-primary tracking-tight leading-[1.15] mb-6">
+        Destrave sua fala em inglês já no primeiro dia usando suas músicas favoritas.
+      </h1>
+
+      <p class="text-base sm:text-lg text-ink-secondary max-w-2xl mx-auto leading-relaxed mb-10">
+        Um método prático de 7 dias onde você aprende a ouvir e pronunciar inglês real através de hits conhecidos — sem gramática chata e sem decoreba.
+      </p>
+
+      <!-- Bloco de Imagem do Produto -->
+      <div class="max-w-3xl mx-auto mb-10">
+        <div class="rounded-2xl overflow-hidden border border-surface-border bg-surface-subtle shadow-sm">
+          <img
+            src="06247472.jpeg"
+            alt="Inglês no Ritmo — Desafio 7 Dias"
+            class="w-full h-auto block object-cover"
+            onerror="this.onerror=null; this.src='mockup-curso.png'; this.parentElement.classList.add('min-h-[260px]', 'flex', 'items-center', 'justify-center');"
+          />
+        </div>
+      </div>
+
+      <!-- Preço e CTA -->
+      <div class="max-w-md mx-auto">
+        <p class="text-sm sm:text-base text-ink-secondary mb-4">
+          <strong class="font-semibold text-ink-primary">Acesso Vitalício por R$ 27,00</strong> (Pagamento único • Sem mensalidade)
+        </p>
+
+        <a href="#oferta" class="inline-flex items-center justify-center gap-2.5 w-full bg-action-green hover:bg-action-greenHover text-white font-semibold text-base sm:text-lg py-4 px-8 rounded-xl transition-colors">
+          <span>Começar Agora por R$ 27,00</span>
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
+          </svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- BLOCO 2: O PROBLEMA VS. A SOLUÇÃO (2 COLUNAS SIMPLES)                 -->
+  <!-- ===================================================================== -->
+  <section class="py-16 sm:py-20 px-4 sm:px-6 bg-surface-subtle border-y border-surface-border">
+    <div class="max-w-5xl mx-auto">
+      <div class="max-w-3xl mx-auto text-center mb-12">
+        <h2 class="text-2xl sm:text-3xl font-bold text-ink-primary tracking-tight leading-snug">
+          Por que você entende a letra lendo, mas trava na hora de ouvir ou falar?
+        </h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8">
+        <!-- Coluna 1: O jeito tradicional -->
+        <div class="bg-surface-white border border-surface-border rounded-2xl p-7 sm:p-8">
+          <div class="flex items-center gap-3 mb-4">
+            <div class="w-9 h-9 rounded-lg border border-surface-border flex items-center justify-center text-ink-secondary">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+              </svg>
+            </div>
+            <h3 class="text-lg font-bold text-ink-primary">
+              O jeito tradicional
+            </h3>
+          </div>
+          <p class="text-sm sm:text-base text-ink-secondary leading-relaxed">
+            Te ensinam a ler palavra por palavra, como um robô (<em>"I want to hold your hand"</em>). Na velocidade real de uma música ou conversa, seu ouvido não acompanha.
+          </p>
+        </div>
+
+        <!-- Coluna 2: O Método Inglês no Ritmo -->
+        <div class="bg-surface-white border border-ink-navy rounded-2xl p-7 sm:p-8">
+          <div class="flex items-center gap-3 mb-4">
+            <div class="w-9 h-9 rounded-lg bg-ink-navy flex items-center justify-center text-white">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5" />
+              </svg>
+            </div>
+            <h3 class="text-lg font-bold text-ink-primary">
+              O Método Inglês no Ritmo
+            </h3>
+          </div>
+          <p class="text-sm sm:text-base text-ink-secondary leading-relaxed">
+            Você aprende as conexões sonoras que os nativos realmente usam (<em>"I wanna hold your hand"</em>). Usando o ritmo da música, seu cérebro memoriza a pronúncia natural logo na primeira aula de 15 minutos.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- BLOCO 3: EXEMPLOS PRÁTICOS NA TELA (CLEAN)                            -->
+  <!-- ===================================================================== -->
+  <section class="py-16 sm:py-20 px-4 sm:px-6 bg-surface-white">
+    <div class="max-w-4xl mx-auto">
+      <div class="text-center mb-12">
+        <h2 class="text-2xl sm:text-3xl font-bold text-ink-primary tracking-tight">
+          Veja na prática como funciona a decodificação musical
+        </h2>
+      </div>
+
+      <div class="border border-surface-border rounded-2xl divide-y divide-surface-border overflow-hidden bg-surface-white">
+        <!-- Linha 1: The Beatles -->
+        <div class="p-6 sm:p-7 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div class="sm:w-1/4">
+            <span class="text-sm font-bold text-ink-navy block">The Beatles</span>
+          </div>
+          <div class="sm:w-3/4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+            <div>
+              <span class="text-xs text-ink-secondary block mb-0.5">Escrito:</span>
+              <span class="text-sm sm:text-base text-ink-secondary italic">"I want to hold your hand"</span>
+            </div>
+            <svg class="hidden sm:block w-5 h-5 text-ink-secondary shrink-0" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M17.25 8.25L21 12m0 0l-3.75 3.75M21 12H3" />
+            </svg>
+            <div class="sm:text-right">
+              <span class="text-xs text-ink-secondary block mb-0.5">Como se fala no ritmo:</span>
+              <strong class="text-base sm:text-lg font-bold text-ink-primary">"Ai uâna hôul-djór hénd"</strong>
+            </div>
+          </div>
+        </div>
+
+        <!-- Linha 2: Queen -->
+        <div class="p-6 sm:p-7 flex flex-col sm:flex-row sm:items-center justify-between gap-4 bg-surface-subtle/50">
+          <div class="sm:w-1/4">
+            <span class="text-sm font-bold text-ink-navy block">Queen</span>
+          </div>
+          <div class="sm:w-3/4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+            <div>
+              <span class="text-xs text-ink-secondary block mb-0.5">Escrito:</span>
+              <span class="text-sm sm:text-base text-ink-secondary italic">"We are going to rock you"</span>
+            </div>
+            <svg class="hidden sm:block w-5 h-5 text-ink-secondary shrink-0" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M17.25 8.25L21 12m0 0l-3.75 3.75M21 12H3" />
+            </svg>
+            <div class="sm:text-right">
+              <span class="text-xs text-ink-secondary block mb-0.5">Como se fala no ritmo:</span>
+              <strong class="text-base sm:text-lg font-bold text-ink-primary">"Uí ár gôna rók iú"</strong>
+            </div>
+          </div>
+        </div>
+
+        <!-- Linha 3: Black Eyed Peas -->
+        <div class="p-6 sm:p-7 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div class="sm:w-1/4">
+            <span class="text-sm font-bold text-ink-navy block">Black Eyed Peas</span>
+          </div>
+          <div class="sm:w-3/4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+            <div>
+              <span class="text-xs text-ink-secondary block mb-0.5">Escrito:</span>
+              <span class="text-sm sm:text-base text-ink-secondary italic">"I have got a feeling"</span>
+            </div>
+            <svg class="hidden sm:block w-5 h-5 text-ink-secondary shrink-0" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M17.25 8.25L21 12m0 0l-3.75 3.75M21 12H3" />
+            </svg>
+            <div class="sm:text-right">
+              <span class="text-xs text-ink-secondary block mb-0.5">Como se fala no ritmo:</span>
+              <strong class="text-base sm:text-lg font-bold text-ink-primary">"Aiv góra fí-lin"</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- BLOCO 4: O QUE VOCÊ VAI APRENDER (EMENTA CLEAN DAS 7 AULAS)           -->
+  <!-- ===================================================================== -->
+  <section class="py-16 sm:py-20 px-4 sm:px-6 bg-surface-subtle border-y border-surface-border">
+    <div class="max-w-4xl mx-auto">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <h2 class="text-2xl sm:text-3xl font-bold text-ink-primary tracking-tight mb-3">
+          O cronograma completo do Desafio 7 Dias
+        </h2>
+        <p class="text-sm sm:text-base text-ink-secondary leading-relaxed">
+          Aulas curtas de 10 a 15 minutos direto ao ponto para você praticar no celular ou computador.
+        </p>
+      </div>
+
+      <div class="bg-surface-white border border-surface-border rounded-2xl divide-y divide-surface-border">
+        <div class="p-5 sm:px-7 flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-6">
+          <span class="text-xs font-bold uppercase tracking-wider text-ink-navy w-24 shrink-0">Aula 00</span>
+          <p class="text-sm sm:text-base text-ink-primary">
+            Boas-vindas e como treinar seu ouvido desde o primeiro minuto
+          </p>
+        </div>
+
+        <div class="p-5 sm:px-7 flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-6">
+          <span class="text-xs font-bold uppercase tracking-wider text-ink-navy w-24 shrink-0">Dia 01</span>
+          <p class="text-sm sm:text-base text-ink-primary">
+            Conexões Reais com <em>"Let It Be"</em> — The Beatles
+          </p>
+        </div>
+
+        <div class="p-5 sm:px-7 flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-6">
+          <span class="text-xs font-bold uppercase tracking-wider text-ink-navy w-24 shrink-0">Dia 02</span>
+          <p class="text-sm sm:text-base text-ink-primary">
+            Ritmo e Contrações com <em>"Shape of You"</em> — Ed Sheeran
+          </p>
+        </div>
+
+        <div class="p-5 sm:px-7 flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-6">
+          <span class="text-xs font-bold uppercase tracking-wider text-ink-navy w-24 shrink-0">Dia 03</span>
+          <p class="text-sm sm:text-base text-ink-primary">
+            Pronúncia Americana com <em>"Someone Like You"</em> — Adele
+          </p>
+        </div>
+
+        <div class="p-5 sm:px-7 flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-6">
+          <span class="text-xs font-bold uppercase tracking-wider text-ink-navy w-24 shrink-0">Dia 04</span>
+          <p class="text-sm sm:text-base text-ink-primary">
+            Gírias Nativas com <em>"Uptown Funk"</em> — Bruno Mars
+          </p>
+        </div>
+
+        <div class="p-5 sm:px-7 flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-6">
+          <span class="text-xs font-bold uppercase tracking-wider text-ink-navy w-24 shrink-0">Dia 05</span>
+          <p class="text-sm sm:text-base text-ink-primary">
+            Fluidez Natural com <em>"Yellow"</em> — Coldplay
+          </p>
+        </div>
+
+        <div class="p-5 sm:px-7 flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-6">
+          <span class="text-xs font-bold uppercase tracking-wider text-ink-navy w-24 shrink-0">Dia 06</span>
+          <p class="text-sm sm:text-base text-ink-primary">
+            Velocidade e Entonação com <em>"Blinding Lights"</em> — The Weeknd
+          </p>
+        </div>
+
+        <div class="p-5 sm:px-7 flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-6">
+          <span class="text-xs font-bold uppercase tracking-wider text-ink-navy w-24 shrink-0">Dia 07</span>
+          <p class="text-sm sm:text-base text-ink-primary">
+            Revisão Final e Desafio de Fala Completa
+          </p>
+        </div>
+
+        <div class="p-5 sm:px-7 flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-6 bg-surface-subtle/60 rounded-b-2xl">
+          <span class="text-xs font-bold uppercase tracking-wider text-ink-navy w-24 shrink-0">Bônus Incluso</span>
+          <p class="text-sm sm:text-base font-medium text-ink-primary">
+            Acesso à Playlist Guiada Oficial no Spotify + Certificado de Conclusão
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- BLOCO 5: OFERTA ÚNICA E DIRETA (#oferta)                              -->
+  <!-- ===================================================================== -->
+  <section id="oferta" class="py-16 sm:py-20 px-4 sm:px-6 bg-surface-white">
+    <div class="max-w-4xl mx-auto">
+      <div class="text-center mb-10">
+        <h2 class="text-2xl sm:text-3xl font-bold text-ink-primary tracking-tight">
+          Comece hoje mesmo sem mensalidades
+        </h2>
+      </div>
+
+      <!-- Card Único Centralizado -->
+      <div class="max-w-lg mx-auto bg-surface-white border border-surface-border rounded-2xl p-7 sm:p-10 shadow-sm">
+        <h3 class="text-xl sm:text-2xl font-bold text-ink-primary pb-6 mb-6 border-b border-surface-border">
+          Desafio 7 Dias — Inglês no Ritmo
+        </h3>
+
+        <ul class="space-y-4 text-sm sm:text-base text-ink-secondary mb-8">
+          <li class="flex items-start gap-3">
+            <svg class="w-5 h-5 text-action-green shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5" />
+            </svg>
+            <span>Acesso vitalício às 7 aulas práticas com músicas</span>
+          </li>
+          <li class="flex items-start gap-3">
+            <svg class="w-5 h-5 text-action-green shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5" />
+            </svg>
+            <span>Letras traduzidas e com guia de pronúncia</span>
+          </li>
+          <li class="flex items-start gap-3">
+            <svg class="w-5 h-5 text-action-green shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5" />
+            </svg>
+            <span>Bônus: Playlist Guiada Oficial no Spotify</span>
+          </li>
+          <li class="flex items-start gap-3">
+            <svg class="w-5 h-5 text-action-green shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5" />
+            </svg>
+            <span>Certificado de Conclusão</span>
+          </li>
+          <li class="flex items-start gap-3">
+            <svg class="w-5 h-5 text-action-green shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5" />
+            </svg>
+            <span>Suporte para dúvidas na plataforma</span>
+          </li>
+        </ul>
+
+        <!-- Preço -->
+        <div class="pt-6 border-t border-surface-border mb-6">
+          <p class="text-sm text-ink-secondary mb-1">
+            De <span class="line-through">R$ 97,00</span> por
+          </p>
+          <div class="flex flex-wrap items-baseline gap-2">
+            <span class="text-3xl sm:text-4xl font-extrabold text-ink-primary">R$ 27,00 à vista</span>
+            <span class="text-sm text-ink-secondary">(ou 6x de R$ 5,17)</span>
+          </div>
+        </div>
+
+        <!-- Botão Verde Grande -->
+        <a href="#checkout-27" class="inline-flex items-center justify-center w-full bg-action-green hover:bg-action-greenHover text-white font-semibold text-base sm:text-lg py-4 px-6 rounded-xl transition-colors">
+          Garantir Meu Acesso por R$ 27,00
+        </a>
+
+        <!-- Rodapé do Card -->
+        <div class="mt-4 flex items-center justify-center gap-2 text-xs text-ink-secondary text-center">
+          <svg class="w-4 h-4 text-ink-secondary shrink-0" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M16.5 10.5V6.75a4.5 4.5 0 10-9 0v3.75m-.75 11.25h10.5a2.25 2.25 0 002.25-2.25v-6.75a2.25 2.25 0 00-2.25-2.25H6.75a2.25 2.25 0 00-2.25 2.25v6.75a2.25 2.25 0 002.25 2.25z" />
+          </svg>
+          <span>Compra 100% segura via PIX ou Cartão • Acesso imediato no e-mail.</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- BLOCO 6: GARANTIA DE 30 DIAS (FAIXA HORIZONTAL CLEAN)                 -->
+  <!-- ===================================================================== -->
+  <section class="py-12 sm:py-16 px-4 sm:px-6 bg-surface-subtle border-y border-surface-border">
+    <div class="max-w-4xl mx-auto">
+      <div class="flex flex-col sm:flex-row items-start sm:items-center gap-5 bg-surface-white border border-surface-border rounded-2xl p-6 sm:p-8">
+        <div class="w-12 h-12 rounded-xl border border-surface-border flex items-center justify-center text-ink-navy shrink-0">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285z" />
+          </svg>
+        </div>
+        <p class="text-sm sm:text-base text-ink-secondary leading-relaxed">
+          <strong class="font-bold text-ink-primary">Garantia Incondicional de 30 Dias.</strong> Entre, assista à primeira aula e teste o método com a primeira música. Se não gostar ou achar que não é para você, basta pedir o reembolso dentro de 30 dias e devolvemos 100% do seu dinheiro sem perguntas.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- BLOCO 7: PERGUNTAS FREQUENTES (FAQ MINIMALISTA) + RODAPÉ              -->
+  <!-- ===================================================================== -->
+  <section class="py-16 sm:py-20 px-4 sm:px-6 bg-surface-white">
+    <div class="max-w-3xl mx-auto">
+      <h2 class="text-2xl sm:text-3xl font-bold text-ink-primary tracking-tight text-center mb-10">
+        Perguntas Frequentes
+      </h2>
+
+      <div class="border-t border-surface-border divide-y divide-surface-border" id="faq-list">
+        <!-- Pergunta 1 -->
+        <div class="faq-row">
+          <button type="button" class="faq-btn w-full py-5 flex items-center justify-between text-left gap-4">
+            <span class="text-base font-semibold text-ink-primary">Preciso saber algum inglês para começar?</span>
+            <svg class="faq-chevron w-5 h-5 text-ink-secondary shrink-0 transition-transform duration-200" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5" />
+            </svg>
+          </button>
+          <div class="faq-content">
+            <p class="pb-5 text-sm sm:text-base text-ink-secondary leading-relaxed">
+              Não. O método foi criado tanto para quem está começando do absoluto zero quanto para quem já estudou antes, mas trava na hora de ouvir e pronunciar.
+            </p>
+          </div>
+        </div>
+
+        <!-- Pergunta 2 -->
+        <div class="faq-row">
+          <button type="button" class="faq-btn w-full py-5 flex items-center justify-between text-left gap-4">
+            <span class="text-base font-semibold text-ink-primary">Por quanto tempo terei acesso ao curso?</span>
+            <svg class="faq-chevron w-5 h-5 text-ink-secondary shrink-0 transition-transform duration-200" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5" />
+            </svg>
+          </button>
+          <div class="faq-content">
+            <p class="pb-5 text-sm sm:text-base text-ink-secondary leading-relaxed">
+              O acesso é vitalício. Você realiza um pagamento único de R$ 27,00, sem mensalidades, e pode assistir e revisar as aulas quando quiser.
+            </p>
+          </div>
+        </div>
+
+        <!-- Pergunta 3 -->
+        <div class="faq-row">
+          <button type="button" class="faq-btn w-full py-5 flex items-center justify-between text-left gap-4">
+            <span class="text-base font-semibold text-ink-primary">Como recebo o acesso após o pagamento?</span>
+            <svg class="faq-chevron w-5 h-5 text-ink-secondary shrink-0 transition-transform duration-200" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5" />
+            </svg>
+          </button>
+          <div class="faq-content">
+            <p class="pb-5 text-sm sm:text-base text-ink-secondary leading-relaxed">
+              Assim que o pagamento via PIX ou Cartão é confirmado, você recebe automaticamente um e-mail com seu link e dados de login para acessar a área de alunos.
+            </p>
+          </div>
+        </div>
+
+        <!-- Pergunta 4 -->
+        <div class="faq-row">
+          <button type="button" class="faq-btn w-full py-5 flex items-center justify-between text-left gap-4">
+            <span class="text-base font-semibold text-ink-primary">Posso assistir pelo celular?</span>
+            <svg class="faq-chevron w-5 h-5 text-ink-secondary shrink-0 transition-transform duration-200" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5" />
+            </svg>
+          </button>
+          <div class="faq-content">
+            <p class="pb-5 text-sm sm:text-base text-ink-secondary leading-relaxed">
+              Sim. As aulas e os guias de pronúncia funcionam perfeitamente em qualquer celular, tablet ou computador.
+            </p>
+          </div>
+        </div>
+
+        <!-- Pergunta 5 -->
+        <div class="faq-row">
+          <button type="button" class="faq-btn w-full py-5 flex items-center justify-between text-left gap-4">
+            <span class="text-base font-semibold text-ink-primary">Como funciona a garantia de 30 dias?</span>
+            <svg class="faq-chevron w-5 h-5 text-ink-secondary shrink-0 transition-transform duration-200" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5" />
+            </svg>
+          </button>
+          <div class="faq-content">
+            <p class="pb-5 text-sm sm:text-base text-ink-secondary leading-relaxed">
+              Você tem 30 dias corridos para testar o método. Se não ficar satisfeito por qualquer motivo, basta solicitar o reembolso na plataforma e devolvemos 100% do valor pago.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Rodapé Simples -->
+  <footer class="py-10 px-4 sm:px-6 border-t border-surface-border bg-surface-white text-xs sm:text-sm text-ink-secondary">
+    <div class="max-w-5xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
+      <p>© 2026 Inglês no Ritmo. Todos os direitos reservados.</p>
+      <div class="flex items-center gap-6">
+        <a href="termos.html" class="hover:text-ink-primary transition-colors">Termos de Uso</a>
+        <a href="privacidade.html" class="hover:text-ink-primary transition-colors">Política de Privacidade</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JavaScript: Acordeão Minimalista do FAQ -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const rows = document.querySelectorAll('.faq-row');
+
+      rows.forEach((row) => {
+        const btn = row.querySelector('.faq-btn');
+        const content = row.querySelector('.faq-content');
+
+        btn.addEventListener('click', () => {
+          const isOpen = row.classList.contains('open');
+
+          rows.forEach((other) => {
+            other.classList.remove('open');
+            const otherContent = other.querySelector('.faq-content');
+            if (otherContent) otherContent.style.maxHeight = null;
+          });
+
+          if (!isOpen) {
+            row.classList.add('open');
+            content.style.maxHeight = content.scrollHeight + 'px';
+          }
+        });
+      });
+    });
+  </script>
+</body>
+</html>
